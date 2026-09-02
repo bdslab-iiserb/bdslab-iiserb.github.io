@@ -79,7 +79,7 @@ export default function Team() {
 
       {
         name: "Dr. Riya Agarwal",
-        research: "Medical Image Analysis",
+        research: "Radiation Oncologist",
         email: "riyagarwal182@gmail.com",
         linkedin: '',
         scholarProfile: "",
