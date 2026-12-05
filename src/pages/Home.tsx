@@ -48,6 +48,12 @@ const labVideos = [
   {
     id: "ArjP3hiCtuQ",
     title: "Inside Our Lab"
+  },
+
+  {
+    image: getImagePath('Research.png'),
+    title: "Our Research",
+    type: "image"
   }
 ];
 
@@ -317,6 +323,7 @@ export default function Home() {
                   transition={{ duration: 0.3 }}
                   className="aspect-video"
                 >
+                {labVideos[currentVideoIndex].type === "video" ? (
                   <iframe 
                     src={`https://www.youtube.com/embed/${labVideos[currentVideoIndex].id}`}
                     title={labVideos[currentVideoIndex].title}
@@ -324,6 +331,13 @@ export default function Home() {
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                     allowFullScreen
                   ></iframe>
+                ) : (
+                  <img
+                    src={labVideos[currentVideoIndex].image}
+                    alt={labVideos[currentVideoIndex].title}
+                    className="w-full h-full object-contain bg-white"
+                  />
+                )}
                 </motion.div>
               </AnimatePresence>
             </div>
