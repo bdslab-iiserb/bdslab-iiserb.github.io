@@ -43,11 +43,14 @@ const focusAreas = [
 const labVideos = [
   {
     id: "wsSue55t3Jo",
-    title: "Podcast on AI in Mental Health by Dr. Tanmay Basu"
+    title: "Podcast on AI in Mental Health by Dr. Tanmay Basu",
+    type: "video"
+    
   },
   {
     id: "ArjP3hiCtuQ",
-    title: "Inside Our Lab"
+    title: "Inside Our Lab",
+    type: "video"
   },
 
   {
