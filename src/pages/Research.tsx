@@ -163,16 +163,18 @@ export default function Research() {
         >
           <h2 className="text-3xl font-bold mb-6 text-gray-700">Research Focus</h2>
           <p className="text-gray-600 mb-8 text-lg leading-relaxed">
-            The <b>Biomedical Data Science Lab</b> focuses on developing AI-driven solutions for healthcare, bioinformatics, and medical imaging. Our research is aimed at improving disease diagnosis, treatment planning, and healthcare delivery through data science and machine learning.
+            The <b>Biomedical Data Science Research group</b> at IISER Bhopal tries to generate novel personalized Artificial Intelligence (AI) based solutions for precise diagnostics and treatment planning in cancer care, trauma care and mental health assessment. The group has been actively working in collaboration with many hospitals (AIIMS Bhopal, Jawaharlal Nehru Cancer Hospital, Bhopal Memorial Hospital and Research Center) to develop interpretable, customized and personalized radiotherapy planning and whole slide histopathology analysis software for head neck cancer, in precise squamous cell carcinoma, which is very prevalent in Central India. The group has been keenly focusing on developing open source India datasets with gold labels in various domains of cancer care annotated by expert oncologists and oncopathologist in order to create standard Indian benchmarks for proper evaluation of the state of the generative AI models. Further the group emphasizes to develop Large Language Models (LLM) and Generative AI based solutions for evidence synthesis in biomedical literature and gene network inference. Apart from this the supervisor of this has experience and interests to work on generating novel natural language processing and information retrieval frameworks in spirit of the time and need of various application areas. 
+
           </p>
-          <h3 className="text-2xl font-semibold mb-4 text-gray-700">Research Interests</h3>
+          <h3 className="text-2xl font-semibold mb-4 text-gray-700">Some of the key research areas of the group include:</h3>
           <ul className="list-disc list-inside mb-8 text-gray-600 space-y-1 text-lg">
-            <li>AI for Better Medical Diagnostics and Treatment Planning</li>
-            <li>Biomedical Data Science</li>
-            <li>Knowledge Discovery in Radiology Data</li>
-            <li>Information Extraction from Unstructured Text</li>
-            <li>Natural Language Processing (NLP)</li>
-            <li>Social Media and Scientific Literature Mining</li>
+            <li>Automated and personalized Tumor and Object At Risk (OAR) contouring for radiotherapy planning</li>
+            <li>AI based dose estimation and planning solution for precise radiotherapy delivery</li>
+            <li>Automated interpretable solution for malignancy detection in histopathology slides</li>
+            <li>Interpretable and customized pedicle screw fixation planning for spine surgery and therapy</li>
+            <li>LLM based literature and text mining for biomedical evidence synthesis and knowledge graph generation</li>
+            <li>Deep learning based solution for brain haemorrhage and brain tumor delineation</li>
+            <li>Building generative AI framework for gene network inference</li>
           </ul>
         </motion.section>
 
