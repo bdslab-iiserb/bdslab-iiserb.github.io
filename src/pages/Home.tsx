@@ -68,6 +68,12 @@ const labVideos = [
     image: getImagePath('toi-feature.jpg'),
     title: "Lab research feature in The Times of India",
     type: "image"
+  },
+
+  {
+    image: getImagePath('article.jpeg'),
+    title: "Lab research feature in City Bhaskar",
+    type: "image"
   }
 
 
