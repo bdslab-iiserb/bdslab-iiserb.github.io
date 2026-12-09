@@ -57,7 +57,20 @@ const labVideos = [
     image: getImagePath('Research.png'),
     title: "Our Research",
     type: "image"
+  },
+  {
+    image: getImagePath('saisab-sigir-2026-best-paper.jpg'),
+    title: " Our Best paper",
+    type: "image"
+  },
+
+  {
+    image: getImagePath('toi-feature.jpg'),
+    title: "Lab research feature in The Times of India",
+    type: "image"
   }
+
+
 ];
 
 export default function Home() {
@@ -340,6 +353,7 @@ export default function Home() {
                     alt={labVideos[currentVideoIndex].title}
                     className="w-full h-full object-contain bg-white"
                   />
+                  
                 )}
                 </motion.div>
               </AnimatePresence>
