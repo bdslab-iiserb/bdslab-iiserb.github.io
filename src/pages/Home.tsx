@@ -267,13 +267,13 @@ export default function Home() {
                 gradient: "from-orange-500 to-orange-600",
                 link: "https://aclanthology.org/2025.finnlp-2.21.pdf"
               },
-                            {
+                           /* {
                 title: "Paper Accepted at Frontiers in Bioinformatics Journal",
                 description: "Congratulations to Pragya and team!",
                 icon: "🎉",
                 gradient: "from-blue-500 to-orange-600",
                 
-              }
+              }*/
 
             ].map((news, index) => {
               const NewsWrapper = news.link ? 'a' : 'div';
