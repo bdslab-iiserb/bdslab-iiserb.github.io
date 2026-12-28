@@ -153,6 +153,23 @@ const galleryImages: Photo[] = [
     width: 1600,
     height: 1200,
   },
+  {
+        image: getImagePath('Devraj_indoml.jpg'),
+        caption: 'Devraj presenting his work at Indo-ML, December 2026',
+        category: 'Conferences & Talks',
+        width: 1204,
+        height: 1600,
+
+  },
+  {
+        image: getImagePath('Soumyadeep_indoml.jpg'),
+        caption: 'Soumyadeep presenting his work at Indo-ML, December 2026',
+        category: 'Conferences & Talks',
+        width: 1204,
+        height: 1600,
+
+  },
+
 ];
 
 export default function Gallery() {
