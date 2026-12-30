@@ -74,6 +74,12 @@ const labVideos = [
     image: getImagePath('article.jpeg'),
     title: "Lab research feature in City Bhaskar",
     type: "image"
+  },
+
+  {
+    image: getImagePath('news.jpeg'),
+    title: "Our Research featured in Nav Duniya",
+    type: "image"
   }
 
 

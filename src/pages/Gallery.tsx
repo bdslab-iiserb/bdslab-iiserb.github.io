@@ -100,14 +100,14 @@ const galleryImages: Photo[] = [
   {
     image: getImagePath('ms-felicitation-saisab.jpeg'),
     caption: 'Saisab receiving a memento at the felicitation of the MS students',
-    category: 'Milestones',
+    category: 'Awards & Media',
     width: 1280,
     height: 960,
   },
   {
     image: getImagePath('ms-felicitation-srutanik.jpeg'),
     caption: 'Srutanik receiving a memento at the felicitation of the MS students',
-    category: 'Milestones',
+    category: 'Awards & Media',
     width: 1280,
     height: 960,
   },
