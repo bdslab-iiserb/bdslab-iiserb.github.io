@@ -22,7 +22,7 @@ export default function Navbar() {
     { path: '/gallery', label: 'Gallery' },
 
     // Courses link opens the Advanced NLP course page directly
-    { path: '/courses/advanced-nlp', label: 'Courses' },
+    // { path: '/courses/advanced-nlp', label: 'Courses' },
 
     { path: 'https://github.com/bdslab-iiserb', label: 'GitHub', external: true },
     { path: '/contact', label: 'Contact' }

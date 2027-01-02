@@ -10,13 +10,13 @@ function getImagePath(name: string): string {
   return `/images/${name}`;
 }
 
-// Use the function to define image paths
-const backgroundImages = [
-  getImagePath('histopath.jpg'),
-  getImagePath('braintumour.png'),
-  getImagePath('lungstum.jpg'),
-  getImagePath('nlpusecase.png')
-];
+// // Use the function to define image paths
+// const backgroundImages = [
+//   getImagePath('histopath.jpg'),
+//   getImagePath('braintumour.png'),
+//   getImagePath('lungstum.jpg'),
+//   getImagePath('nlpusecase.png')
+// ];
 
 const focusAreas = [
   {
@@ -87,7 +87,7 @@ const labVideos = [
 
 export default function Home() {
   const [selectedArea, setSelectedArea] = useState<number | null>(null);
-  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  // const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
   const navigate = useNavigate();
   const location = useLocation();
@@ -97,21 +97,21 @@ export default function Home() {
     window.scrollTo(0, 0);
   }, [location.pathname]);
 
-  // Preload images
-  useEffect(() => {
-    backgroundImages.forEach(src => {
-      const img = new Image();
-      img.src = src;
-    });
-  }, []);
+  // // Preload images
+  // useEffect(() => {
+  //   backgroundImages.forEach(src => {
+  //     const img = new Image();
+  //     img.src = src;
+  //   });
+  // }, []);
 
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentImageIndex((current) => (current + 1) % backgroundImages.length);
-    }, 5000);
+  // useEffect(() => {
+  //   const interval = setInterval(() => {
+  //     setCurrentImageIndex((current) => (current + 1) % backgroundImages.length);
+  //   }, 5000);
 
-    return () => clearInterval(interval);
-  }, []);
+  //   return () => clearInterval(interval);
+  // }, []);
 
   // Video navigation functions
   const nextVideo = () => {
@@ -123,64 +123,89 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-cyan-50">
-      {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center py-20">
-        <div className="absolute inset-0 z-0">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={currentImageIndex}
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }} 
-              exit={{ opacity: 0 }}
-              transition={{ duration: 0.8 }}
-              className="w-full h-full"
-            >
-              <img
-                src={backgroundImages[currentImageIndex]}
-                alt="Background"
-                className="w-full h-full object-cover brightness-110 contrast-105" 
-                loading="eager"
-              />
-            </motion.div>
-          </AnimatePresence>
-          <div className="absolute inset-0 bg-gradient-to-br from-white/40 via-blue-50/50 to-cyan-50/60 backdrop-blur-[2px]"></div>
-        </div>
+    // <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-cyan-50">
+    //   {/* Hero Section */}
+    //   <section className="relative min-h-screen flex items-center justify-center py-20">
+    //     <div className="absolute inset-0 z-0">
+    //       <AnimatePresence mode="wait">
+    //         <motion.div
+    //           key={currentImageIndex}
+    //           initial={{ opacity: 0 }}
+    //           animate={{ opacity: 1 }} 
+    //           exit={{ opacity: 0 }}
+    //           transition={{ duration: 0.8 }}
+    //           className="w-full h-full"
+    //         >
+    //           <img
+    //             src={backgroundImages[currentImageIndex]}
+    //             alt="Background"
+    //             className="w-full h-full object-cover brightness-110 contrast-105" 
+    //             loading="eager"
+    //           />
+    //         </motion.div>
+    //       </AnimatePresence>
+    //       <div className="absolute inset-0 bg-gradient-to-br from-white/40 via-blue-50/50 to-cyan-50/60 backdrop-blur-[2px]"></div>
+    //     </div>
         
-        <div className="relative z-10 text-center px-4 max-w-5xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-            className="bg-white/95 backdrop-blur-xl rounded-3xl p-12 shadow-2xl border border-blue-100" 
+    //     <div className="relative z-10 text-center px-4 max-w-5xl mx-auto">
+    //       <motion.div
+    //         initial={{ opacity: 0, y: 20 }}
+    //         animate={{ opacity: 1, y: 0 }}
+    //         transition={{ duration: 0.8 }}
+    //         className="bg-white/95 backdrop-blur-xl rounded-3xl p-12 shadow-2xl border border-blue-100" 
+    //       >
+    //         <h1 className="text-5xl md:text-7xl font-bold mb-6">
+    //           <span className="bg-gradient-to-r from-blue-600 via-cyan-600 to-blue-500 bg-clip-text text-transparent">
+    //             Biomedical Data Science Lab
+    //           </span>
+    //         </h1>
+    //         <p className="text-xl md:text-2xl font-semibold text-gray-700 mb-8 tracking-wide">
+    //           Indian Institute of Science Education and Research{' '}
+    //           <span className="text-blue-600 font-bold">(IISER)</span>{' '}
+    //           <span className="text-cyan-600 font-bold">Bhopal</span>
+    //         </p>            
+    //         <p className="text-lg md:text-xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
+    //           Advancing healthcare through artificial intelligence and data science innovations. 
+    //           Our research focuses on medical imaging, clinical text analysis, and biomedical literature mining.
+    //         </p>
+    //         <button 
+    //           onClick={() => navigate('/research')}
+    //           className="group bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white px-10 py-4 rounded-xl transition-all duration-300 flex items-center gap-2 mx-auto text-lg font-semibold shadow-lg hover:shadow-xl"
+    //         >
+    //           Explore Our Research
+    //           <ArrowRight className="group-hover:translate-x-1 transition-transform" />
+    //         </button>
+    //       </motion.div>
+    //     </div>
+    //   </section>
+
+    <div className="min-h-screen bg-white">
+      {/* Hero Section */}
+      <section className="pt-40 pb-16 px-4 bg-slate-50 border-b border-slate-200">
+        <div className="max-w-4xl mx-auto text-center">
+          <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+            Biomedical Data Science Lab
+          </h1>
+          <p className="text-lg font-medium text-slate-600 mb-6">
+            Indian Institute of Science Education and Research (IISER) Bhopal
+          </p>
+          <p className="text-lg text-slate-700 mb-8 max-w-3xl mx-auto leading-relaxed">
+            Advancing healthcare through artificial intelligence and data science innovations.
+            Our research focuses on medical imaging, clinical text analysis, and biomedical literature mining.
+          </p>
+          <button
+            onClick={() => navigate('/research')}
+            className="bg-blue-700 hover:bg-blue-800 text-white px-8 py-3 rounded-lg transition-colors inline-flex items-center gap-2 font-semibold"
           >
-            <h1 className="text-5xl md:text-7xl font-bold mb-6">
-              <span className="bg-gradient-to-r from-blue-600 via-cyan-600 to-blue-500 bg-clip-text text-transparent">
-                Biomedical Data Science Lab
-              </span>
-            </h1>
-            <p className="text-xl md:text-2xl font-semibold text-gray-700 mb-8 tracking-wide">
-              Indian Institute of Science Education and Research{' '}
-              <span className="text-blue-600 font-bold">(IISER)</span>{' '}
-              <span className="text-cyan-600 font-bold">Bhopal</span>
-            </p>            
-            <p className="text-lg md:text-xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
-              Advancing healthcare through artificial intelligence and data science innovations. 
-              Our research focuses on medical imaging, clinical text analysis, and biomedical literature mining.
-            </p>
-            <button 
-              onClick={() => navigate('/research')}
-              className="group bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-700 hover:to-cyan-700 text-white px-10 py-4 rounded-xl transition-all duration-300 flex items-center gap-2 mx-auto text-lg font-semibold shadow-lg hover:shadow-xl"
-            >
-              Explore Our Research
-              <ArrowRight className="group-hover:translate-x-1 transition-transform" />
-            </button>
-          </motion.div>
+            Explore Our Research
+            <ArrowRight size={20} />
+          </button>
         </div>
       </section>
 
       {/* Research Focus Areas */}
-      <section className="py-24 px-4 bg-gradient-to-b from-white to-blue-50">
+      {/* <section className="py-24 px-4 bg-gradient-to-b from-white to-blue-50"> */}
+      <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold text-center mb-6">
             <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
@@ -198,12 +223,14 @@ export default function Home() {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.2 }}
-                className="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all cursor-pointer border border-blue-100 hover:border-blue-300 group"
+                // className="bg-white rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all cursor-pointer border border-blue-100 hover:border-blue-300 group"
+                className="bg-white rounded-lg p-8 shadow-sm hover:shadow-md transition-all cursor-pointer border border-blue-100 hover:border-blue-300 group"
                 onClick={() => setSelectedArea(index)}
               >
                 <div className="text-blue-600 mb-4 group-hover:scale-110 transition-transform">{area.icon}</div>
                 <h3 className="text-xl font-bold mb-3 text-gray-800 group-hover:text-blue-600 transition-colors">{area.title}</h3>
-                <p className="text-gray-600 line-clamp-3 leading-relaxed">{area.description}</p>
+                {/* <p className="text-gray-600 line-clamp-3 leading-relaxed">{area.description}</p> */}
+                <p className="text-gray-600 line-clamp-6 leading-relaxed">{area.description}</p>
                 <button className="mt-4 text-blue-600 hover:text-cyan-600 font-semibold transition-colors">
                   Learn more →
                 </button>
@@ -224,7 +251,8 @@ export default function Home() {
       </section>
 
       {/* News Section */}
-      <section className="py-24 px-4 bg-gradient-to-br from-blue-50 via-cyan-50 to-white">
+      {/* <section className="py-24 px-4 bg-gradient-to-br from-blue-50 via-cyan-50 to-white"> */}
+      <section className="py-16 px-4 bg-slate-50">
         <div className="max-w-6xl mx-auto">
           <motion.h2 
             className="text-4xl md:text-5xl font-bold text-center mb-6"
@@ -297,17 +325,18 @@ export default function Home() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className={`group relative bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden border border-blue-100 hover:border-blue-300 ${news.link ? 'cursor-pointer' : ''}`}
+                  // className={`group relative bg-white rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden border border-blue-100 hover:border-blue-300 ${news.link ? 'cursor-pointer' : ''}`}
+                  className={`group relative bg-white rounded-lg shadow-sm hover:shadow-md transition-all duration-300 overflow-hidden border border-blue-100 hover:border-blue-300 ${news.link ? 'cursor-pointer' : ''}`}
                 >
                   <NewsWrapper {...wrapperProps}>
                     {/* Gradient top border */}
-                    <div className={`h-2 bg-gradient-to-r ${news.gradient}`}></div>
+                    {/* <div className={`h-2 bg-gradient-to-r ${news.gradient}`}></div> */}
                     
                     <div className="p-6">
                       {/* Icon */}
-                      <div className="text-4xl mb-4 group-hover:scale-110 transition-transform duration-300">
+                      {/* <div className="text-4xl mb-4 group-hover:scale-110 transition-transform duration-300">
                         {news.icon}
-                      </div>
+                      </div> */}
                       
                       {/* Title */}
                       <h3 className="text-lg font-bold text-gray-800 mb-3 leading-tight">
@@ -328,7 +357,7 @@ export default function Home() {
                     </div>
 
                     {/* Hover effect overlay */}
-                    <div className={`absolute inset-0 bg-gradient-to-br ${news.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300 pointer-events-none`}></div>
+                    {/* <div className={`absolute inset-0 bg-gradient-to-br ${news.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300 pointer-events-none`}></div> */}
                   </NewsWrapper>
                 </motion.div>
               );
@@ -338,8 +367,10 @@ export default function Home() {
       </section>
 
       {/* Lab Videos Section */}
-      <section className="py-24 px-4 bg-gradient-to-b from-white to-blue-50">
-        <div className="max-w-4xl mx-auto">
+      {/* <section className="py-24 px-4 bg-gradient-to-b from-white to-blue-50"> */}
+      <section className="py-16 px-4 bg-white">
+        {/* <div className="max-w-4xl mx-auto"> */}
+        <div className="max-w-2xl mx-auto">
           <h2 className="text-4xl md:text-5xl font-bold text-center mb-6">
             <span className="bg-gradient-to-r from-blue-600 to-cyan-600 bg-clip-text text-transparent">
               Media
