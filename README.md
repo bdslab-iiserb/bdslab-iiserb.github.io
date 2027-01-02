@@ -12,15 +12,23 @@ review → merge workflow that is mandatory from now on.
 
 ## Table of Contents
 
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Getting Started Locally](#getting-started-locally)
-- [Making Common Edits (The Easy Stuff)](#making-common-edits-the-easy-stuff)
-- [Adding a New Course](#adding-a-new-course)
-- [Deployment](#deployment)
-- [Contribution Workflow & Norms](#contribution-workflow--norms)
-- [Code Style](#code-style)
-- [License](#license)
+- [Biomedical Data Science Lab (BDS Lab) @ IISER Bhopal — Website](#biomedical-data-science-lab-bds-lab--iiser-bhopal--website)
+  - [Table of Contents](#table-of-contents)
+  - [Tech Stack](#tech-stack)
+  - [Project Structure](#project-structure)
+  - [Getting Started Locally](#getting-started-locally)
+    - [Prerequisites](#prerequisites)
+    - [Install \& run](#install--run)
+  - [Making Common Edits (The Easy Stuff)](#making-common-edits-the-easy-stuff)
+    - [Adding images](#adding-images)
+    - [A note on quotes](#a-note-on-quotes)
+  - [Adding a New Course](#adding-a-new-course)
+  - [Deployment](#deployment)
+  - [Contribution Workflow \& Norms](#contribution-workflow--norms)
+    - [Norms every contributor must follow](#norms-every-contributor-must-follow)
+    - [Commit style](#commit-style)
+  - [Code Style](#code-style)
+  - [License](#license)
 
 ---
 
@@ -53,17 +61,12 @@ review → merge workflow that is mandatory from now on.
 │   ├── App.tsx                     # Routes for all pages
 │   ├── components/                 # Reusable UI components
 │   ├── data/
-│   │   ├── detailedProjectData.tsx # "Project Spotlights" on Research page
-│   │   └── courses/                # Course content (TA-editable)
-│   │       ├── index.ts            # Course registry
-│   │       └── advancedNlp.tsx     # ★ All Advanced NLP course content
+│   │   └── detailedProjectData.tsx # "Project Spotlights" on Research page
 │   └── pages/                      # One file per page
 │       ├── Home.tsx                # Hero, focus areas, news, videos
 │       ├── Team.tsx                # Team members, alumni
 │       ├── Research.tsx            # Focus, publications carousel, projects
 │       ├── Gallery.tsx             # Photo gallery
-│       ├── Courses.tsx             # Course listing page
-│       ├── Courses/AdvancedNLP.tsx # Advanced NLP page (thin wrapper)
 │       └── Contact.tsx             # Contact details, map
 ├── index.html
 ├── package.json
@@ -121,7 +124,6 @@ and edit the text/values — you almost never need to touch styling or component
 | **Project spotlights**             | `src/data/detailedProjectData.tsx`                          | Modal project data                                |
 | **News announcements**             | `src/pages/Home.tsx` (the news array)                       | Each news item has title, description, optional link |
 | **Gallery photos / captions**      | `src/pages/Gallery.tsx` + `public/images/gallery/`          | Add the image file first, then its entry          |
-| **Advanced NLP course content**    | `src/data/courses/advancedNlp.tsx` ★                        | The ONLY file TAs need to edit for the course     |
 | **Contact details / map**          | `src/pages/Contact.tsx`                                     |                                                |
 | **Site images (logos, photos)**    | `public/images/`                                            | Use lowercase descriptive filenames               |
 

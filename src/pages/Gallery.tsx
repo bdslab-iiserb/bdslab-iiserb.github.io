@@ -64,7 +64,7 @@ const galleryImages: Photo[] = [
   },
   {
     image: getImagePath('care-conference-lecture.jpg'),
-    caption: 'Dr. Tanmay Basu delivering a lecture at the CARE Conference, IIT Guwahati',
+    caption: 'Dr. Tanmay Basu delivering a lecture at the Instructional Course in Spine (ICS) 2026, hosted by the Association of Spine Surgeons of India (ASSI) in Bhopal',
     category: 'Conferences & Talks',
     width: 4080,
     height: 3060,
@@ -154,19 +154,19 @@ const galleryImages: Photo[] = [
     height: 1200,
   },
   {
-        image: getImagePath('Devraj-indoml.jpg'),
-        caption: 'Devraj presenting his work at Indo-ML, December 2026',
-        category: 'Conferences & Talks',
-        width: 1204,
-        height: 1600,
+    image: getImagePath('Devraj-indoml.jpg'),
+    caption: 'Devraj presenting his work at Indo-ML, December 2026',
+    category: 'Conferences & Talks',
+    width: 1204,
+    height: 1600,
 
   },
   {
-        image: getImagePath('Soumyadeep-indoml.jpg'),
-        caption: 'Soumyadeep presenting his work at Indo-ML, December 2026',
-        category: 'Conferences & Talks',
-        width: 1204,
-        height: 1600,
+    image: getImagePath('Soumyadeep-indoml.jpg'),
+    caption: 'Soumyadeep presenting his work at Indo-ML, December 2026',
+    category: 'Conferences & Talks',
+    width: 1204,
+    height: 1600,
 
   },
 
@@ -252,11 +252,10 @@ export default function Gallery() {
                 setActiveCategory(category);
                 setLightboxIndex(null);
               }}
-              className={`px-5 py-2 rounded-full text-sm font-medium border transition-colors ${
-                activeCategory === category
+              className={`px-5 py-2 rounded-full text-sm font-medium border transition-colors ${activeCategory === category
                   ? 'bg-blue-600 border-blue-600 text-white shadow-md'
                   : 'bg-white border-gray-200 text-gray-600 hover:border-blue-400 hover:text-blue-600'
-              }`}
+                }`}
             >
               {category}
             </button>
